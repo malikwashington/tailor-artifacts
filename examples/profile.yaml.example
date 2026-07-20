@@ -1,0 +1,45 @@
+# Superset profile — a fictional event photographer (synthetic example).
+# Copy to the repo root as profile.yaml and replace with YOUR identity, offer,
+# and proof points. Quote every multi-word string (unquoted "word: word" is a
+# YAML trap — emit will refuse it).
+#
+# proof_points are the SUPERSET the tailor selects from — list everything true;
+# the judge picks the 2-4 that fit each target. anchor_facts are the numbers/
+# names that must survive VERBATIM into any artifact that uses that point.
+
+identity:
+  name: "Rowan Park"
+  email: "rowan@example.com"
+  website: "rowanpark.example.com"
+
+offer: >
+  Event and live-performance photography — full-night coverage, edited
+  galleries delivered within 72 hours, licensed for the venue's promotion.
+
+proof_points:
+  - key: residency_2025
+    text: "Shot a 12-week Thursday-night residency at a 250-cap listening room; the venue used the galleries for all season promo."
+    anchor_facts:
+      - "12-week"
+      - "250-cap"
+  - key: turnaround
+    text: "Delivers edited highlight sets within 72 hours; full galleries within a week — venues can post while the night is still fresh."
+    anchor_facts:
+      - "72 hours"
+  - key: festival_credential
+    text: "Photo-pit credentialed at two regional festivals in 2025; comfortable with fast low-light stage work."
+    anchor_facts:
+      - "two regional festivals"
+  - key: portrait_work
+    text: "Also shoots artist portraits and press kits — 30+ musicians photographed for EPKs."
+    anchor_facts:
+      - "30+"
+
+policy:
+  voice: "Plain, direct, first person. Short sentences. No exclamation marks."
+  banned_phrases:
+    - "passionate"
+    - "world-class"
+    - "cutting-edge"
+    - "I hope this email finds you well"
+  max_words: 180

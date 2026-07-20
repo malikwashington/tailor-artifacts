@@ -1,0 +1,18 @@
+{
+  "targets": [
+    {
+      "id": "bluebird-hall",
+      "name": "Bluebird Hall",
+      "channel": "email",
+      "context": "Bluebird Hall is a 300-capacity music venue booking indie and folk acts Thursday through Saturday. Their site says: 'We're a room built for listening — we care about how a night feels and how it looks the morning after.' Their Instagram posts phone photos from staff; no photographer is credited. They run a monthly 'First Thursdays' emerging-artist showcase.",
+      "notes": "Warm lead — the booker liked a gallery Rowan posted from another room."
+    },
+    {
+      "id": "cedar-arts-council",
+      "name": "Cedar Arts Council",
+      "channel": "letter",
+      "context": "The Cedar Arts Council funds and produces a free summer concert series in Cedar Park, six Saturday events, June through August. Their call for vendors and contractors says they need 'documentation of each event for our funders and next season's marketing' and that they value 'contractors who deliver on schedule with minimal supervision.'",
+      "notes": ""
+    }
+  ]
+}

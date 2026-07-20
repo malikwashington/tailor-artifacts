@@ -1,0 +1,18 @@
+# user data — never ship real inputs, drafts, or state
+# root-anchored so the committed examples/sample-run/ walkthrough is not ignored
+/profile.yaml
+/targets.json
+/out/
+/records/
+/artifacts/
+
+# python / os
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# review-gate scaffolding — local proof, not shipped
+/.review-attestation.json
+/.review-history.jsonl
+/reviews/
