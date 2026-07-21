@@ -7,6 +7,15 @@ profile truthfully supports it, your voice, your facts kept verbatim. A
 deterministic critique gate checks every draft before a human reviews it.
 Nothing is ever sent by the tool.
 
+## Origin
+This is the generalized, public form of a résumé-tailoring engine I run
+privately on my own job search — the same `emit → judge → build → critique`
+loop with a structural truth gate and a human-review stop, abstracted from
+that production pipeline with the personal data stripped out. The pattern was
+proven there on real inputs; what's here is the shareable, domain-general
+version (pitch a venue, a client, a funder — not just a role), complete and
+tested on its own.
+
 ## How it works
 1. **emit** — `profile.yaml` (identity, offer, proof points with anchor
    facts, voice policy) + `targets.json` (each target with real context
