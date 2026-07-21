@@ -1,6 +1,6 @@
 # tailor-artifacts
 
-**Personalized artifacts at scale, with a truth guardrail.** One superset
+**Personalized artifacts, one per target, with a truth guardrail.** One superset
 profile in; one target-specific draft per target out — proof points
 selected for that target, the target's own language mirrored where the
 profile truthfully supports it, your voice, your facts kept verbatim. A
@@ -8,13 +8,16 @@ deterministic critique gate checks every draft before a human reviews it.
 Nothing is ever sent by the tool.
 
 ## Origin
-This is the generalized, public form of a résumé-tailoring engine I run
-privately on my own job search — the same `emit → judge → build → critique`
-loop with a structural truth gate and a human-review stop, abstracted from
-that production pipeline with the personal data stripped out. The pattern was
-proven there on real inputs; what's here is the shareable, domain-general
-version (pitch a venue, a client, a funder — not just a role), complete and
-tested on its own.
+This is a standalone skill that reimplements a résumé-tailoring engine I built
+and run privately for my own job search — the same `emit → judge → build →
+critique` loop with a structural truth gate and a human-review stop. The private
+version is a larger, multi-module system wired into ranking and trackers; this is
+that mechanism rebuilt as a minimal, domain-general tool (pitch a client, a
+funder, a venue — not just a role), complete and tested on its own.
+
+I built it to run entirely on my Claude Code subscription and without incurring
+additional costs: the judging is done by Claude Code subagents, not a billable
+Anthropic API key, so tailoring a whole batch adds nothing to my bill.
 
 ## How it works
 1. **emit** — `profile.yaml` (identity, offer, proof points with anchor
@@ -103,7 +106,7 @@ photographer pitching a fictional venue and a fictional arts council) ship.
 ## Companion skills
 `blind-review` is the natural second gate: run each clean draft past a cold
 reader who knows nothing about you before you send it. `docket-llm` and `lna`
-share the same worklist kernel pointed at scoring instead of drafting — the
+share the same worklist pattern pointed at scoring instead of drafting — the
 implementations are deliberately parallel rather than abstracted, so each
 skill stays readable and self-contained.
 

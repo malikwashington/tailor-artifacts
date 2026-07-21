@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tailor-artifacts — personalized artifacts at scale, with a truth guardrail.
+"""tailor-artifacts — personalized artifacts, one per target, with a truth guardrail.
 
 You keep a SUPERSET profile (who you are, what you offer, proof points with
 their anchor facts). For each target (a venue, a client, a funder, an outlet)

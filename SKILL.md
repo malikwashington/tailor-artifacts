@@ -1,11 +1,11 @@
 ---
 name: tailor-artifacts
-description: Draft one personalized artifact (email, letter, proposal, message) per target from the user's superset profile — proof points selected per target, the target's language mirrored, anchor facts kept verbatim, a deterministic critique gate before anything is reviewed. Invoke when the user wants personalized outreach or documents at scale ("pitch these venues", "write a tailored proposal for each of these clients") — never for sending; drafts stop at Ready for Review.
+description: Draft one personalized artifact (email, letter, proposal, message) per target from the user's superset profile — proof points selected per target, the target's language mirrored, anchor facts kept verbatim, a deterministic critique gate before anything is reviewed. Invoke when the user wants personalized outreach or documents, one tailored per target ("pitch these clients", "write a tailored proposal for each of these funders") — never for sending; drafts stop at Ready for Review.
 ---
 
 # tailor-artifacts
 
-Personalized artifacts at scale, with a truth guardrail. The user keeps one
+Personalized artifacts, one per target, with a truth guardrail. The user keeps one
 superset profile (identity, offer, proof points with anchor facts); for each
 target, a judge selects the few proof points that genuinely fit, mirrors the
 target's own language, and drafts the artifact in the user's voice. A
@@ -15,8 +15,8 @@ declared key (structural checks, not prose-level truthfulness — see rule 5).
 Nothing is ever sent; a human reviews and sends.
 
 ## When to use
-- Outreach at scale where each message must be specific to its recipient (venues,
-  clients, funders, outlets, investors) — not mail-merge with a name token.
+- Per-recipient outreach where each message must be specific to its recipient
+  (clients, funders, venues, outlets, investors) — not mail-merge with a name token.
 - Tailored documents per recipient: proposals, cover notes, pitch letters.
 - NOT for: sending anything (no channel integration by design), artifacts
   whose claims can't be grounded in a profile proof point, or screening
