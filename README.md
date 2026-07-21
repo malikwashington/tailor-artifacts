@@ -15,6 +15,9 @@ version is a larger, multi-module system wired into ranking and trackers; this i
 that mechanism rebuilt as a minimal, domain-general tool (pitch a client, a
 funder, a venue — not just a role), complete and tested on its own.
 
+See the [system map →](https://malikwashington.github.io/skill-generator/) for where tailoring
+fits in the larger pipeline it was rebuilt from.
+
 I built it to run entirely on my Claude Code subscription and without incurring
 additional costs: the judging is done by Claude Code subagents, not a billable
 Anthropic API key, so tailoring a whole batch adds nothing to my bill.
